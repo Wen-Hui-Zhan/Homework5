@@ -1,0 +1,1847 @@
+[
+  {
+    "shelter_id": "和平國小",
+    "risk_level": "Low",
+    "mean_elevation": 28.36,
+    "max_slope": 45.47,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1293.04,
+    "elevation_std": 19.95
+  },
+  {
+    "shelter_id": "大坡村辦公處",
+    "risk_level": "Low",
+    "mean_elevation": 289.78,
+    "max_slope": 30.68,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 872.41,
+    "elevation_std": 17.72
+  },
+  {
+    "shelter_id": "臺東縣池上鄉大坡國民小學",
+    "risk_level": "Low",
+    "mean_elevation": 283.29,
+    "max_slope": 30.68,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 626.52,
+    "elevation_std": 18.67
+  },
+  {
+    "shelter_id": "慶豐村辦公處",
+    "risk_level": "Low",
+    "mean_elevation": 277.33,
+    "max_slope": 30.68,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 631.75,
+    "elevation_std": 13.75
+  },
+  {
+    "shelter_id": "豐南社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 299.91,
+    "max_slope": 41.73,
+    "river_distance_category": "<500m",
+    "river_distance_m": 450.67,
+    "elevation_std": 13.78
+  },
+  {
+    "shelter_id": "玉寶宮",
+    "risk_level": "High",
+    "mean_elevation": 240.73,
+    "max_slope": 33.14,
+    "river_distance_category": "<500m",
+    "river_distance_m": 447.32,
+    "elevation_std": 8.19
+  },
+  {
+    "shelter_id": "永豐社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 257.46,
+    "max_slope": 32.29,
+    "river_distance_category": "<500m",
+    "river_distance_m": 313.47,
+    "elevation_std": 22.95
+  },
+  {
+    "shelter_id": "富里老人文康中心",
+    "risk_level": "High",
+    "mean_elevation": 238.45,
+    "max_slope": 30.53,
+    "river_distance_category": "<500m",
+    "river_distance_m": 353.31,
+    "elevation_std": 18.79
+  },
+  {
+    "shelter_id": "石平社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 266.8,
+    "max_slope": 49.3,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 822.5,
+    "elevation_std": 57.06
+  },
+  {
+    "shelter_id": "富里鄉公所2樓",
+    "risk_level": "Low",
+    "mean_elevation": 246.0,
+    "max_slope": 32.62,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 730.61,
+    "elevation_std": 28.49
+  },
+  {
+    "shelter_id": "石牌社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 217.94,
+    "max_slope": 27.67,
+    "river_distance_category": "<500m",
+    "river_distance_m": 274.38,
+    "elevation_std": 12.98
+  },
+  {
+    "shelter_id": "明里社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 223.58,
+    "max_slope": 45.13,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1262.83,
+    "elevation_std": 22.7
+  },
+  {
+    "shelter_id": "羅山縱管處",
+    "risk_level": "High",
+    "mean_elevation": 222.67,
+    "max_slope": 35.6,
+    "river_distance_category": "<500m",
+    "river_distance_m": 216.77,
+    "elevation_std": 11.35
+  },
+  {
+    "shelter_id": "古風國小",
+    "risk_level": "High",
+    "mean_elevation": 211.67,
+    "max_slope": 43.37,
+    "river_distance_category": "<500m",
+    "river_distance_m": 484.37,
+    "elevation_std": 15.72
+  },
+  {
+    "shelter_id": "崙天社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 211.76,
+    "max_slope": 46.45,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 575.45,
+    "elevation_std": 19.38
+  },
+  {
+    "shelter_id": "新興竹田聯合社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 238.76,
+    "max_slope": 26.1,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 690.18,
+    "elevation_std": 27.36
+  },
+  {
+    "shelter_id": "萬寧社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 185.0,
+    "max_slope": 20.54,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 903.13,
+    "elevation_std": 7.17
+  },
+  {
+    "shelter_id": "東里社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 163.96,
+    "max_slope": 20.56,
+    "river_distance_category": "<500m",
+    "river_distance_m": 457.79,
+    "elevation_std": 5.38
+  },
+  {
+    "shelter_id": "長良社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 169.19,
+    "max_slope": 42.0,
+    "river_distance_category": "<500m",
+    "river_distance_m": 349.46,
+    "elevation_std": 9.21
+  },
+  {
+    "shelter_id": "清水社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 254.56,
+    "max_slope": 53.46,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1641.37,
+    "elevation_std": 69.93
+  },
+  {
+    "shelter_id": "吳江社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 169.1,
+    "max_slope": 44.66,
+    "river_distance_category": "<500m",
+    "river_distance_m": 281.03,
+    "elevation_std": 29.31
+  },
+  {
+    "shelter_id": "卓樂社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 232.2,
+    "max_slope": 57.18,
+    "river_distance_category": "<500m",
+    "river_distance_m": 383.56,
+    "elevation_std": 62.04
+  },
+  {
+    "shelter_id": "樂合社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 189.63,
+    "max_slope": 62.64,
+    "river_distance_category": "<500m",
+    "river_distance_m": 271.54,
+    "elevation_std": 52.87
+  },
+  {
+    "shelter_id": "源城社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 176.01,
+    "max_slope": 42.56,
+    "river_distance_category": "<500m",
+    "river_distance_m": 198.15,
+    "elevation_std": 23.6
+  },
+  {
+    "shelter_id": "玉里慈惠堂",
+    "risk_level": "Low",
+    "mean_elevation": 134.18,
+    "max_slope": 7.03,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 621.32,
+    "elevation_std": 3.78
+  },
+  {
+    "shelter_id": "中正堂",
+    "risk_level": "Low",
+    "mean_elevation": 131.8,
+    "max_slope": 8.89,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1362.33,
+    "elevation_std": 3.69
+  },
+  {
+    "shelter_id": "東豐社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 138.88,
+    "max_slope": 31.46,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 520.32,
+    "elevation_std": 27.86
+  },
+  {
+    "shelter_id": "卓溪多功能活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 191.63,
+    "max_slope": 46.31,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 585.79,
+    "elevation_std": 36.73
+  },
+  {
+    "shelter_id": "大禹社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 103.92,
+    "max_slope": 35.42,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1422.24,
+    "elevation_std": 4.1
+  },
+  {
+    "shelter_id": "觀音社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 109.33,
+    "max_slope": 52.93,
+    "river_distance_category": "<500m",
+    "river_distance_m": 333.14,
+    "elevation_std": 24.12
+  },
+  {
+    "shelter_id": "太平國小",
+    "risk_level": "Low",
+    "mean_elevation": 170.53,
+    "max_slope": 49.49,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 831.74,
+    "elevation_std": 59.46
+  },
+  {
+    "shelter_id": "太平社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 130.66,
+    "max_slope": 50.25,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 981.79,
+    "elevation_std": 21.04
+  },
+  {
+    "shelter_id": "松浦社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 96.43,
+    "max_slope": 44.36,
+    "river_distance_category": "<500m",
+    "river_distance_m": 356.84,
+    "elevation_std": 18.3
+  },
+  {
+    "shelter_id": "三民社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 97.33,
+    "max_slope": 44.01,
+    "river_distance_category": "<500m",
+    "river_distance_m": 210.86,
+    "elevation_std": 14.59
+  },
+  {
+    "shelter_id": "古楓社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 208.89,
+    "max_slope": 47.45,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1655.01,
+    "elevation_std": 47.4
+  },
+  {
+    "shelter_id": "立山社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 208.89,
+    "max_slope": 47.45,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1655.01,
+    "elevation_std": 47.4
+  },
+  {
+    "shelter_id": "崙山國小",
+    "risk_level": "Low",
+    "mean_elevation": 162.66,
+    "max_slope": 45.81,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1130.39,
+    "elevation_std": 31.69
+  },
+  {
+    "shelter_id": "崙山社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 168.48,
+    "max_slope": 46.7,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1175.19,
+    "elevation_std": 31.11
+  },
+  {
+    "shelter_id": "春日社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 93.26,
+    "max_slope": 15.35,
+    "river_distance_category": "<500m",
+    "river_distance_m": 307.74,
+    "elevation_std": 4.81
+  },
+  {
+    "shelter_id": "舞鶴社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 229.54,
+    "max_slope": 49.8,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2743.87,
+    "elevation_std": 7.52
+  },
+  {
+    "shelter_id": "靜浦國小大禮堂",
+    "risk_level": "High",
+    "mean_elevation": 18.71,
+    "max_slope": 54.61,
+    "river_distance_category": "<500m",
+    "river_distance_m": 283.04,
+    "elevation_std": 16.6
+  },
+  {
+    "shelter_id": "德武里原住民多功能活動中心",
+    "risk_level": "High",
+    "mean_elevation": 147.66,
+    "max_slope": 43.67,
+    "river_distance_category": "<500m",
+    "river_distance_m": 356.28,
+    "elevation_std": 31.6
+  },
+  {
+    "shelter_id": "賓朗村活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 3141.79,
+    "max_slope": 65.12,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 25658.31,
+    "elevation_std": 90.03
+  },
+  {
+    "shelter_id": "港口活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 36.22,
+    "max_slope": 49.48,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1317.5,
+    "elevation_std": 26.77
+  },
+  {
+    "shelter_id": "瑞穗青蓮寺",
+    "risk_level": "High",
+    "mean_elevation": 81.96,
+    "max_slope": 19.71,
+    "river_distance_category": "<500m",
+    "river_distance_m": 171.32,
+    "elevation_std": 3.23
+  },
+  {
+    "shelter_id": "花蓮縣鶴岡國民小學",
+    "risk_level": "High",
+    "mean_elevation": 82.33,
+    "max_slope": 10.43,
+    "river_distance_category": "<500m",
+    "river_distance_m": 152.15,
+    "elevation_std": 3.26
+  },
+  {
+    "shelter_id": "瑞良社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 77.23,
+    "max_slope": 28.98,
+    "river_distance_category": "<500m",
+    "river_distance_m": 312.29,
+    "elevation_std": 5.21
+  },
+  {
+    "shelter_id": "花蓮縣瑞穗鄉瑞美國民小學",
+    "risk_level": "High",
+    "mean_elevation": 79.18,
+    "max_slope": 10.67,
+    "river_distance_category": "<500m",
+    "river_distance_m": 105.61,
+    "elevation_std": 4.71
+  },
+  {
+    "shelter_id": "瑞美社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 78.96,
+    "max_slope": 10.08,
+    "river_distance_category": "<500m",
+    "river_distance_m": 150.29,
+    "elevation_std": 4.82
+  },
+  {
+    "shelter_id": "奇美社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 63.3,
+    "max_slope": 66.63,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1590.96,
+    "elevation_std": 32.97
+  },
+  {
+    "shelter_id": "紅葉社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 207.04,
+    "max_slope": 45.97,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 593.71,
+    "elevation_std": 48.99
+  },
+  {
+    "shelter_id": "花蓮縣立瑞穗國民中學",
+    "risk_level": "Low",
+    "mean_elevation": 100.48,
+    "max_slope": 8.31,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1371.97,
+    "elevation_std": 5.16
+  },
+  {
+    "shelter_id": "瑞祥社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 148.13,
+    "max_slope": 44.25,
+    "river_distance_category": "<500m",
+    "river_distance_m": 101.92,
+    "elevation_std": 29.07
+  },
+  {
+    "shelter_id": "瑞穗社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 94.09,
+    "max_slope": 8.31,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1259.24,
+    "elevation_std": 5.1
+  },
+  {
+    "shelter_id": "豐裡活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 843.38,
+    "max_slope": 52.54,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2267.56,
+    "elevation_std": 98.08
+  },
+  {
+    "shelter_id": "鶴岡社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 91.33,
+    "max_slope": 34.85,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 727.35,
+    "elevation_std": 11.2
+  },
+  {
+    "shelter_id": "瑞北社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 99.41,
+    "max_slope": 16.65,
+    "river_distance_category": "<500m",
+    "river_distance_m": 400.51,
+    "elevation_std": 4.32
+  },
+  {
+    "shelter_id": "八里灣基督長老教會",
+    "risk_level": "Low",
+    "mean_elevation": 109.2,
+    "max_slope": 54.41,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 860.6,
+    "elevation_std": 34.96
+  },
+  {
+    "shelter_id": "富民社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 164.56,
+    "max_slope": 15.38,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1257.7,
+    "elevation_std": 5.21
+  },
+  {
+    "shelter_id": "馬遠社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 191.02,
+    "max_slope": 39.04,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 747.55,
+    "elevation_std": 27.22
+  },
+  {
+    "shelter_id": "馬遠國民小學",
+    "risk_level": "Low",
+    "mean_elevation": 199.15,
+    "max_slope": 39.04,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 738.12,
+    "elevation_std": 36.93
+  },
+  {
+    "shelter_id": "富源社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 168.84,
+    "max_slope": 5.97,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1645.21,
+    "elevation_std": 5.25
+  },
+  {
+    "shelter_id": "富源消防分隊",
+    "risk_level": "Low",
+    "mean_elevation": 168.27,
+    "max_slope": 6.51,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1679.22,
+    "elevation_std": 5.33
+  },
+  {
+    "shelter_id": "富興社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 173.22,
+    "max_slope": 6.91,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1599.73,
+    "elevation_std": 6.54
+  },
+  {
+    "shelter_id": "光復自強外役監獄",
+    "risk_level": "Low",
+    "mean_elevation": 230.8,
+    "max_slope": 47.91,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1020.64,
+    "elevation_std": 31.92
+  },
+  {
+    "shelter_id": "花東山琉璃禪寺",
+    "risk_level": "Low",
+    "mean_elevation": 251.9,
+    "max_slope": 43.11,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 756.61,
+    "elevation_std": 32.43
+  },
+  {
+    "shelter_id": "豐濱國中禮堂",
+    "risk_level": "High",
+    "mean_elevation": 37.17,
+    "max_slope": 57.26,
+    "river_distance_category": "<500m",
+    "river_distance_m": 349.8,
+    "elevation_std": 36.12
+  },
+  {
+    "shelter_id": "大富國小",
+    "risk_level": "Low",
+    "mean_elevation": 181.8,
+    "max_slope": 11.29,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 824.12,
+    "elevation_std": 6.22
+  },
+  {
+    "shelter_id": "大興國小",
+    "risk_level": "High",
+    "mean_elevation": 151.01,
+    "max_slope": 8.84,
+    "river_distance_category": "<500m",
+    "river_distance_m": 473.34,
+    "elevation_std": 4.28
+  },
+  {
+    "shelter_id": "大興活動中心",
+    "risk_level": "High",
+    "mean_elevation": 162.39,
+    "max_slope": 33.84,
+    "river_distance_category": "<500m",
+    "river_distance_m": 444.75,
+    "elevation_std": 13.91
+  },
+  {
+    "shelter_id": "東興部落原住民多功能活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 57.16,
+    "max_slope": 57.99,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2603.01,
+    "elevation_std": 43.72
+  },
+  {
+    "shelter_id": "馬佛活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 136.61,
+    "max_slope": 8.2,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 806.52,
+    "elevation_std": 4.53
+  },
+  {
+    "shelter_id": "砂荖活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 133.41,
+    "max_slope": 32.32,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 510.94,
+    "elevation_std": 11.15
+  },
+  {
+    "shelter_id": "新社國小二樓綜合教室",
+    "risk_level": "Low",
+    "mean_elevation": 59.21,
+    "max_slope": 47.8,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 796.18,
+    "elevation_std": 45.06
+  },
+  {
+    "shelter_id": "光復鄉立托兒所",
+    "risk_level": "Low",
+    "mean_elevation": 123.06,
+    "max_slope": 10.5,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 751.15,
+    "elevation_std": 1.72
+  },
+  {
+    "shelter_id": "西南活動中心",
+    "risk_level": "High",
+    "mean_elevation": 112.3,
+    "max_slope": 14.22,
+    "river_distance_category": "<500m",
+    "river_distance_m": 372.24,
+    "elevation_std": 2.08
+  },
+  {
+    "shelter_id": "太巴塱國小",
+    "risk_level": "High",
+    "mean_elevation": 110.87,
+    "max_slope": 14.22,
+    "river_distance_category": "<500m",
+    "river_distance_m": 195.36,
+    "elevation_std": 2.03
+  },
+  {
+    "shelter_id": "大同活動中心",
+    "risk_level": "High",
+    "mean_elevation": 114.51,
+    "max_slope": 12.35,
+    "river_distance_category": "<500m",
+    "river_distance_m": 188.41,
+    "elevation_std": 1.8
+  },
+  {
+    "shelter_id": "光復鄉公所",
+    "risk_level": "Low",
+    "mean_elevation": 126.98,
+    "max_slope": 41.27,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 804.21,
+    "elevation_std": 16.07
+  },
+  {
+    "shelter_id": "光復國中",
+    "risk_level": "Low",
+    "mean_elevation": 125.17,
+    "max_slope": 37.05,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 926.47,
+    "elevation_std": 9.95
+  },
+  {
+    "shelter_id": "東富國小",
+    "risk_level": "High",
+    "mean_elevation": 118.43,
+    "max_slope": 35.91,
+    "river_distance_category": "<500m",
+    "river_distance_m": 285.34,
+    "elevation_std": 25.51
+  },
+  {
+    "shelter_id": "馬太鞍社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 225.87,
+    "max_slope": 33.76,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1256.08,
+    "elevation_std": 56.97
+  },
+  {
+    "shelter_id": "明利社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 170.58,
+    "max_slope": 42.17,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1979.04,
+    "elevation_std": 45.33
+  },
+  {
+    "shelter_id": "磯崎村辦公處活動中心",
+    "risk_level": "High",
+    "mean_elevation": 84.82,
+    "max_slope": 63.65,
+    "river_distance_category": "<500m",
+    "river_distance_m": 234.8,
+    "elevation_std": 44.95
+  },
+  {
+    "shelter_id": "長橋社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 140.16,
+    "max_slope": 6.27,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1380.0,
+    "elevation_std": 3.49
+  },
+  {
+    "shelter_id": "萬榮鄉立幼兒園",
+    "risk_level": "Low",
+    "mean_elevation": 146.95,
+    "max_slope": 57.65,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1442.39,
+    "elevation_std": 10.98
+  },
+  {
+    "shelter_id": "萬榮社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 188.68,
+    "max_slope": 51.6,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1261.05,
+    "elevation_std": 55.44
+  },
+  {
+    "shelter_id": "森榮里辦公處",
+    "risk_level": "Low",
+    "mean_elevation": 212.24,
+    "max_slope": 61.39,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2295.75,
+    "elevation_std": 61.47
+  },
+  {
+    "shelter_id": "鳳信社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 118.37,
+    "max_slope": 7.18,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2003.82,
+    "elevation_std": 2.54
+  },
+  {
+    "shelter_id": "樂活會館",
+    "risk_level": "Low",
+    "mean_elevation": 106.31,
+    "max_slope": 11.38,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1289.04,
+    "elevation_std": 2.25
+  },
+  {
+    "shelter_id": "鳳林鎮藝文中心",
+    "risk_level": "Low",
+    "mean_elevation": 106.01,
+    "max_slope": 11.38,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1038.51,
+    "elevation_std": 2.28
+  },
+  {
+    "shelter_id": "鳳林國中進德堂",
+    "risk_level": "Low",
+    "mean_elevation": 104.42,
+    "max_slope": 11.38,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 996.71,
+    "elevation_std": 2.25
+  },
+  {
+    "shelter_id": "鳳林鎮公所",
+    "risk_level": "Low",
+    "mean_elevation": 102.27,
+    "max_slope": 5.69,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1103.99,
+    "elevation_std": 2.41
+  },
+  {
+    "shelter_id": "鳳禮,鳳智里活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 101.64,
+    "max_slope": 9.52,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 944.55,
+    "elevation_std": 2.38
+  },
+  {
+    "shelter_id": "鳳義社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 106.28,
+    "max_slope": 8.79,
+    "river_distance_category": "<500m",
+    "river_distance_m": 92.24,
+    "elevation_std": 3.26
+  },
+  {
+    "shelter_id": "鳳仁社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 97.9,
+    "max_slope": 9.52,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 806.26,
+    "elevation_std": 2.5
+  },
+  {
+    "shelter_id": "鳳仁國小羽球館",
+    "risk_level": "Low",
+    "mean_elevation": 96.93,
+    "max_slope": 9.52,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 695.9,
+    "elevation_std": 2.4
+  },
+  {
+    "shelter_id": "大榮2村社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 87.82,
+    "max_slope": 3.79,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1188.41,
+    "elevation_std": 2.01
+  },
+  {
+    "shelter_id": "大榮1村社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 87.82,
+    "max_slope": 3.79,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1188.41,
+    "elevation_std": 2.01
+  },
+  {
+    "shelter_id": "北林3村社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 82.86,
+    "max_slope": 7.01,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 741.51,
+    "elevation_std": 2.64
+  },
+  {
+    "shelter_id": "南平社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 111.09,
+    "max_slope": 8.65,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 677.81,
+    "elevation_std": 4.31
+  },
+  {
+    "shelter_id": "水璉活動中心",
+    "risk_level": "High",
+    "mean_elevation": 126.1,
+    "max_slope": 43.37,
+    "river_distance_category": "<500m",
+    "river_distance_m": 338.12,
+    "elevation_std": 48.06
+  },
+  {
+    "shelter_id": "見晴國民小學",
+    "risk_level": "Low",
+    "mean_elevation": 120.88,
+    "max_slope": 10.37,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 534.19,
+    "elevation_std": 4.13
+  },
+  {
+    "shelter_id": "米棧活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 146.85,
+    "max_slope": 51.88,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1180.66,
+    "elevation_std": 77.52
+  },
+  {
+    "shelter_id": "林榮社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 154.01,
+    "max_slope": 12.71,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 691.17,
+    "elevation_std": 4.25
+  },
+  {
+    "shelter_id": "溪口活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 112.39,
+    "max_slope": 45.62,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 850.38,
+    "elevation_std": 13.01
+  },
+  {
+    "shelter_id": "豐坪活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 51.09,
+    "max_slope": 4.49,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 3029.96,
+    "elevation_std": 3.03
+  },
+  {
+    "shelter_id": "樹湖活動中心",
+    "risk_level": "High",
+    "mean_elevation": 153.13,
+    "max_slope": 40.16,
+    "river_distance_category": "<500m",
+    "river_distance_m": 78.86,
+    "elevation_std": 54.45
+  },
+  {
+    "shelter_id": "豐山國小",
+    "risk_level": "Low",
+    "mean_elevation": 54.04,
+    "max_slope": 6.98,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 922.54,
+    "elevation_std": 2.89
+  },
+  {
+    "shelter_id": "豐山活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 51.64,
+    "max_slope": 6.98,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1044.61,
+    "elevation_std": 2.67
+  },
+  {
+    "shelter_id": "西林社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 1156.84,
+    "max_slope": 76.23,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 3467.3,
+    "elevation_std": 229.81
+  },
+  {
+    "shelter_id": "西林天主堂",
+    "risk_level": "Low",
+    "mean_elevation": 918.58,
+    "max_slope": 79.4,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1768.15,
+    "elevation_std": 225.81
+  },
+  {
+    "shelter_id": "月眉國小",
+    "risk_level": "High",
+    "mean_elevation": 48.55,
+    "max_slope": 33.33,
+    "river_distance_category": "<500m",
+    "river_distance_m": 140.03,
+    "elevation_std": 12.59
+  },
+  {
+    "shelter_id": "月眉國小-米棧分校",
+    "risk_level": "High",
+    "mean_elevation": 48.07,
+    "max_slope": 33.33,
+    "river_distance_category": "<500m",
+    "river_distance_m": 150.21,
+    "elevation_std": 12.08
+  },
+  {
+    "shelter_id": "壽豐活動中心",
+    "risk_level": "High",
+    "mean_elevation": 34.76,
+    "max_slope": 28.79,
+    "river_distance_category": "<500m",
+    "river_distance_m": 159.54,
+    "elevation_std": 1.76
+  },
+  {
+    "shelter_id": "共和活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 30.6,
+    "max_slope": 12.66,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 765.73,
+    "elevation_std": 1.76
+  },
+  {
+    "shelter_id": "壽豐鄉公所",
+    "risk_level": "High",
+    "mean_elevation": 35.03,
+    "max_slope": 32.05,
+    "river_distance_category": "<500m",
+    "river_distance_m": 203.19,
+    "elevation_std": 3.24
+  },
+  {
+    "shelter_id": "文化中心",
+    "risk_level": "High",
+    "mean_elevation": 35.03,
+    "max_slope": 32.05,
+    "river_distance_category": "<500m",
+    "river_distance_m": 203.19,
+    "elevation_std": 3.24
+  },
+  {
+    "shelter_id": "鹽寮活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 66.18,
+    "max_slope": 49.5,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 889.93,
+    "elevation_std": 60.08
+  },
+  {
+    "shelter_id": "光榮活動中心",
+    "risk_level": "High",
+    "mean_elevation": 44.59,
+    "max_slope": 34.84,
+    "river_distance_category": "<500m",
+    "river_distance_m": 315.73,
+    "elevation_std": 8.33
+  },
+  {
+    "shelter_id": "平和活動中心",
+    "risk_level": "High",
+    "mean_elevation": 45.79,
+    "max_slope": 38.67,
+    "river_distance_category": "<500m",
+    "river_distance_m": 289.34,
+    "elevation_std": 8.05
+  },
+  {
+    "shelter_id": "月眉活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 33.86,
+    "max_slope": 16.64,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 923.07,
+    "elevation_std": 2.6
+  },
+  {
+    "shelter_id": "志學活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 46.38,
+    "max_slope": 8.9,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 983.88,
+    "elevation_std": 2.58
+  },
+  {
+    "shelter_id": "池南活動中心",
+    "risk_level": "High",
+    "mean_elevation": 166.54,
+    "max_slope": 45.41,
+    "river_distance_category": "<500m",
+    "river_distance_m": 340.31,
+    "elevation_std": 44.44
+  },
+  {
+    "shelter_id": "光華活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 32.86,
+    "max_slope": 6.46,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2023.48,
+    "elevation_std": 3.04
+  },
+  {
+    "shelter_id": "干城活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 75.85,
+    "max_slope": 10.94,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1144.36,
+    "elevation_std": 3.51
+  },
+  {
+    "shelter_id": "文蘭活動中心",
+    "risk_level": "High",
+    "mean_elevation": 147.82,
+    "max_slope": 53.1,
+    "river_distance_category": "<500m",
+    "river_distance_m": 238.52,
+    "elevation_std": 42.24
+  },
+  {
+    "shelter_id": "仁安活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 11.69,
+    "max_slope": 5.31,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1489.96,
+    "elevation_std": 2.54
+  },
+  {
+    "shelter_id": "南華活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 66.19,
+    "max_slope": 5.04,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2011.92,
+    "elevation_std": 3.62
+  },
+  {
+    "shelter_id": "稻香活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 34.46,
+    "max_slope": 5.24,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2358.15,
+    "elevation_std": 3.05
+  },
+  {
+    "shelter_id": "永興活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 43.37,
+    "max_slope": 5.24,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2781.07,
+    "elevation_std": 3.22
+  },
+  {
+    "shelter_id": "仁和活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 20.87,
+    "max_slope": 5.95,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1504.95,
+    "elevation_std": 2.69
+  },
+  {
+    "shelter_id": "銅門收容所",
+    "risk_level": "Low",
+    "mean_elevation": 180.91,
+    "max_slope": 65.69,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2415.89,
+    "elevation_std": 52.17
+  },
+  {
+    "shelter_id": "東昌活動中心",
+    "risk_level": "High",
+    "mean_elevation": 12.81,
+    "max_slope": 11.09,
+    "river_distance_category": "<500m",
+    "river_distance_m": 199.86,
+    "elevation_std": 2.44
+  },
+  {
+    "shelter_id": "仁里活動中心",
+    "risk_level": "High",
+    "mean_elevation": 15.26,
+    "max_slope": 11.91,
+    "river_distance_category": "<500m",
+    "river_distance_m": 166.87,
+    "elevation_std": 2.38
+  },
+  {
+    "shelter_id": "主農社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 11.78,
+    "max_slope": 11.09,
+    "river_distance_category": "<500m",
+    "river_distance_m": 166.92,
+    "elevation_std": 2.13
+  },
+  {
+    "shelter_id": "福興活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 41.98,
+    "max_slope": 3.98,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1743.68,
+    "elevation_std": 2.82
+  },
+  {
+    "shelter_id": "南昌活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 25.8,
+    "max_slope": 4.22,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 753.78,
+    "elevation_std": 2.28
+  },
+  {
+    "shelter_id": "中正國小",
+    "risk_level": "Medium",
+    "mean_elevation": 10.05,
+    "max_slope": 5.64,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 600.02,
+    "elevation_std": 2.1
+  },
+  {
+    "shelter_id": "中原國小文中三國中預定地",
+    "risk_level": "High",
+    "mean_elevation": 12.49,
+    "max_slope": 11.46,
+    "river_distance_category": "<500m",
+    "river_distance_m": 387.92,
+    "elevation_std": 1.95
+  },
+  {
+    "shelter_id": "吉安國小",
+    "risk_level": "Low",
+    "mean_elevation": 38.53,
+    "max_slope": 6.23,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1295.54,
+    "elevation_std": 2.57
+  },
+  {
+    "shelter_id": "花蓮城隍廟香客大樓",
+    "risk_level": "Medium",
+    "mean_elevation": 5.59,
+    "max_slope": 5.16,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 705.16,
+    "elevation_std": 1.67
+  },
+  {
+    "shelter_id": "吉安活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 37.31,
+    "max_slope": 6.23,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1210.72,
+    "elevation_std": 2.52
+  },
+  {
+    "shelter_id": "五穀宮",
+    "risk_level": "Medium",
+    "mean_elevation": 29.44,
+    "max_slope": 9.49,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 663.47,
+    "elevation_std": 2.21
+  },
+  {
+    "shelter_id": "勝安活動中心",
+    "risk_level": "High",
+    "mean_elevation": 19.84,
+    "max_slope": 9.94,
+    "river_distance_category": "<500m",
+    "river_distance_m": 38.72,
+    "elevation_std": 2.01
+  },
+  {
+    "shelter_id": "宜昌活動中心",
+    "risk_level": "High",
+    "mean_elevation": 22.61,
+    "max_slope": 11.53,
+    "river_distance_category": "<500m",
+    "river_distance_m": 100.71,
+    "elevation_std": 2.06
+  },
+  {
+    "shelter_id": "忠孝國小",
+    "risk_level": "Medium",
+    "mean_elevation": 10.99,
+    "max_slope": 5.38,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 844.79,
+    "elevation_std": 1.96
+  },
+  {
+    "shelter_id": "主權社區活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 14.71,
+    "max_slope": 9.98,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 545.62,
+    "elevation_std": 2.04
+  },
+  {
+    "shelter_id": "勝安宮",
+    "risk_level": "High",
+    "mean_elevation": 20.59,
+    "max_slope": 9.94,
+    "river_distance_category": "<500m",
+    "river_distance_m": 285.13,
+    "elevation_std": 2.19
+  },
+  {
+    "shelter_id": "聖地慈惠堂",
+    "risk_level": "High",
+    "mean_elevation": 21.22,
+    "max_slope": 11.53,
+    "river_distance_category": "<500m",
+    "river_distance_m": 325.42,
+    "elevation_std": 2.19
+  },
+  {
+    "shelter_id": "中正體育館",
+    "risk_level": "High",
+    "mean_elevation": 9.23,
+    "max_slope": 31.42,
+    "river_distance_category": "<500m",
+    "river_distance_m": 292.7,
+    "elevation_std": 4.97
+  },
+  {
+    "shelter_id": "國風國中",
+    "risk_level": "Medium",
+    "mean_elevation": 13.44,
+    "max_slope": 6.08,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 895.63,
+    "elevation_std": 2.19
+  },
+  {
+    "shelter_id": "明義國小",
+    "risk_level": "High",
+    "mean_elevation": 7.88,
+    "max_slope": 5.38,
+    "river_distance_category": "<500m",
+    "river_distance_m": 484.36,
+    "elevation_std": 1.72
+  },
+  {
+    "shelter_id": "花蓮市公所",
+    "risk_level": "High",
+    "mean_elevation": 6.71,
+    "max_slope": 18.35,
+    "river_distance_category": "<500m",
+    "river_distance_m": 151.71,
+    "elevation_std": 1.82
+  },
+  {
+    "shelter_id": "慶豐活動中心",
+    "risk_level": "High",
+    "mean_elevation": 43.06,
+    "max_slope": 8.79,
+    "river_distance_category": "<500m",
+    "river_distance_m": 416.14,
+    "elevation_std": 3.13
+  },
+  {
+    "shelter_id": "國立花蓮農業職業學校",
+    "risk_level": "Medium",
+    "mean_elevation": 10.89,
+    "max_slope": 6.08,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 914.98,
+    "elevation_std": 1.83
+  },
+  {
+    "shelter_id": "花蓮高商",
+    "risk_level": "Medium",
+    "mean_elevation": 9.2,
+    "max_slope": 8.97,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 585.8,
+    "elevation_std": 1.54
+  },
+  {
+    "shelter_id": "北昌活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 14.78,
+    "max_slope": 6.08,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1381.31,
+    "elevation_std": 2.2
+  },
+  {
+    "shelter_id": "南美崙營區",
+    "risk_level": "Low",
+    "mean_elevation": 52.75,
+    "max_slope": 35.22,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 804.19,
+    "elevation_std": 17.4
+  },
+  {
+    "shelter_id": "永安活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 39.74,
+    "max_slope": 5.12,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 739.57,
+    "elevation_std": 3.66
+  },
+  {
+    "shelter_id": "中華國小",
+    "risk_level": "Medium",
+    "mean_elevation": 9.99,
+    "max_slope": 31.59,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 646.95,
+    "elevation_std": 6.16
+  },
+  {
+    "shelter_id": "鑄強國小",
+    "risk_level": "Low",
+    "mean_elevation": 31.53,
+    "max_slope": 9.58,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1184.48,
+    "elevation_std": 5.16
+  },
+  {
+    "shelter_id": "太昌活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 55.93,
+    "max_slope": 11.35,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 769.04,
+    "elevation_std": 4.19
+  },
+  {
+    "shelter_id": "明廉國小",
+    "risk_level": "Low",
+    "mean_elevation": 16.94,
+    "max_slope": 6.25,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1566.0,
+    "elevation_std": 2.14
+  },
+  {
+    "shelter_id": "慈濟大學附設國民中學,小學",
+    "risk_level": "Medium",
+    "mean_elevation": 41.81,
+    "max_slope": 11.68,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 779.8,
+    "elevation_std": 3.65
+  },
+  {
+    "shelter_id": "美崙國中",
+    "risk_level": "Low",
+    "mean_elevation": 22.4,
+    "max_slope": 20.78,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1645.29,
+    "elevation_std": 6.02
+  },
+  {
+    "shelter_id": "自強國中",
+    "risk_level": "Low",
+    "mean_elevation": 13.69,
+    "max_slope": 22.97,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1093.43,
+    "elevation_std": 1.67
+  },
+  {
+    "shelter_id": "花蓮高工",
+    "risk_level": "Low",
+    "mean_elevation": 28.24,
+    "max_slope": 32.05,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1031.6,
+    "elevation_std": 7.25
+  },
+  {
+    "shelter_id": "慈濟大學人文社會學院",
+    "risk_level": "High",
+    "mean_elevation": 43.07,
+    "max_slope": 17.28,
+    "river_distance_category": "<500m",
+    "river_distance_m": 471.24,
+    "elevation_std": 4.24
+  },
+  {
+    "shelter_id": "私立四維高級中學",
+    "risk_level": "Low",
+    "mean_elevation": 19.45,
+    "max_slope": 7.01,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1163.77,
+    "elevation_std": 2.91
+  },
+  {
+    "shelter_id": "行政院國軍退除役官兵輔導委員會花",
+    "risk_level": "Medium",
+    "mean_elevation": 20.74,
+    "max_slope": 31.76,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 967.16,
+    "elevation_std": 7.29
+  },
+  {
+    "shelter_id": "民孝社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 15.07,
+    "max_slope": 23.3,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2106.39,
+    "elevation_std": 7.24
+  },
+  {
+    "shelter_id": "衛生福利部東區老人之家養護院區",
+    "risk_level": "Medium",
+    "mean_elevation": 12.71,
+    "max_slope": 28.22,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 794.89,
+    "elevation_std": 5.01
+  },
+  {
+    "shelter_id": "水源收容所",
+    "risk_level": "High",
+    "mean_elevation": 99.01,
+    "max_slope": 38.97,
+    "river_distance_category": "<500m",
+    "river_distance_m": 305.52,
+    "elevation_std": 35.88
+  },
+  {
+    "shelter_id": "大陳二村活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 15.74,
+    "max_slope": 28.01,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 998.48,
+    "elevation_std": 5.66
+  },
+  {
+    "shelter_id": "花蓮縣立體育場",
+    "risk_level": "Medium",
+    "mean_elevation": 29.6,
+    "max_slope": 12.55,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 811.14,
+    "elevation_std": 4.78
+  },
+  {
+    "shelter_id": "嘉新社區活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 10.56,
+    "max_slope": 18.34,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 915.93,
+    "elevation_std": 1.9
+  },
+  {
+    "shelter_id": "花蓮港天宮",
+    "risk_level": "High",
+    "mean_elevation": 21.58,
+    "max_slope": 9.96,
+    "river_distance_category": "<500m",
+    "river_distance_m": 412.08,
+    "elevation_std": 3.11
+  },
+  {
+    "shelter_id": "國福社區活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 24.89,
+    "max_slope": 9.96,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 646.38,
+    "elevation_std": 3.11
+  },
+  {
+    "shelter_id": "佳林社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 13.43,
+    "max_slope": 20.71,
+    "river_distance_category": "<500m",
+    "river_distance_m": 304.56,
+    "elevation_std": 3.06
+  },
+  {
+    "shelter_id": "國軍805醫院",
+    "risk_level": "Medium",
+    "mean_elevation": 15.01,
+    "max_slope": 11.1,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 606.14,
+    "elevation_std": 2.1
+  },
+  {
+    "shelter_id": "七星潭社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 17.3,
+    "max_slope": 27.98,
+    "river_distance_category": "<500m",
+    "river_distance_m": 146.3,
+    "elevation_std": 12.08
+  },
+  {
+    "shelter_id": "基督教芥菜種會",
+    "risk_level": "High",
+    "mean_elevation": 15.86,
+    "max_slope": 11.1,
+    "river_distance_category": "<500m",
+    "river_distance_m": 437.1,
+    "elevation_std": 2.06
+  },
+  {
+    "shelter_id": "北埔社區活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 18.36,
+    "max_slope": 10.31,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 685.5,
+    "elevation_std": 1.68
+  },
+  {
+    "shelter_id": "大漢社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 16.73,
+    "max_slope": 5.76,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1306.28,
+    "elevation_std": 1.03
+  },
+  {
+    "shelter_id": "復興南營區",
+    "risk_level": "Low",
+    "mean_elevation": 16.32,
+    "max_slope": 5.76,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1505.0,
+    "elevation_std": 0.97
+  },
+  {
+    "shelter_id": "新城鄉立圖書館",
+    "risk_level": "Medium",
+    "mean_elevation": 20.08,
+    "max_slope": 5.42,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 792.36,
+    "elevation_std": 1.73
+  },
+  {
+    "shelter_id": "新城鄉原住民文化館",
+    "risk_level": "Medium",
+    "mean_elevation": 19.95,
+    "max_slope": 5.04,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 876.6,
+    "elevation_std": 1.7
+  },
+  {
+    "shelter_id": "樹林腳社區活動中心",
+    "risk_level": "High",
+    "mean_elevation": 23.67,
+    "max_slope": 15.53,
+    "river_distance_category": "<500m",
+    "river_distance_m": 430.51,
+    "elevation_std": 2.82
+  },
+  {
+    "shelter_id": "康樂社區活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 18.55,
+    "max_slope": 15.25,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 877.27,
+    "elevation_std": 1.76
+  },
+  {
+    "shelter_id": "佳民國小收容所",
+    "risk_level": "Low",
+    "mean_elevation": 29.46,
+    "max_slope": 10.3,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1249.59,
+    "elevation_std": 6.8
+  },
+  {
+    "shelter_id": "景美活動中心",
+    "risk_level": "Medium",
+    "mean_elevation": 48.63,
+    "max_slope": 53.93,
+    "river_distance_category": "500-1000m",
+    "river_distance_m": 984.01,
+    "elevation_std": 48.46
+  },
+  {
+    "shelter_id": "北三棧社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 12.35,
+    "max_slope": 12.92,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1064.83,
+    "elevation_std": 2.99
+  },
+  {
+    "shelter_id": "順安農宅示範中心",
+    "risk_level": "Low",
+    "mean_elevation": 15.49,
+    "max_slope": 7.74,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2402.96,
+    "elevation_std": 5.1
+  },
+  {
+    "shelter_id": "秀林國小收容所",
+    "risk_level": "Low",
+    "mean_elevation": 55.58,
+    "max_slope": 58.75,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1172.46,
+    "elevation_std": 42.55
+  },
+  {
+    "shelter_id": "禪光育幼院",
+    "risk_level": "Low",
+    "mean_elevation": 16.71,
+    "max_slope": 16.99,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2100.23,
+    "elevation_std": 3.72
+  },
+  {
+    "shelter_id": "天主教聲遠之家",
+    "risk_level": "Low",
+    "mean_elevation": 15.03,
+    "max_slope": 16.99,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1946.02,
+    "elevation_std": 4.1
+  },
+  {
+    "shelter_id": "新城社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 16.8,
+    "max_slope": 16.99,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1768.37,
+    "elevation_std": 4.21
+  },
+  {
+    "shelter_id": "興田社區活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 23.4,
+    "max_slope": 20.41,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1941.44,
+    "elevation_std": 4.36
+  },
+  {
+    "shelter_id": "富世活動中心",
+    "risk_level": "High",
+    "mean_elevation": 88.14,
+    "max_slope": 70.43,
+    "river_distance_category": "<500m",
+    "river_distance_m": 321.07,
+    "elevation_std": 53.62
+  },
+  {
+    "shelter_id": "崇德國小收容所",
+    "risk_level": "Low",
+    "mean_elevation": 53.52,
+    "max_slope": 62.46,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 2180.33,
+    "elevation_std": 47.97
+  },
+  {
+    "shelter_id": "和平活動中心",
+    "risk_level": "Low",
+    "mean_elevation": 35.42,
+    "max_slope": 46.33,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1328.76,
+    "elevation_std": 32.54
+  },
+  {
+    "shelter_id": "南澳高中",
+    "risk_level": "Low",
+    "mean_elevation": 87.85,
+    "max_slope": 47.0,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1058.95,
+    "elevation_std": 47.95
+  },
+  {
+    "shelter_id": "金洋國小",
+    "risk_level": "Low",
+    "mean_elevation": 87.74,
+    "max_slope": 39.73,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1178.65,
+    "elevation_std": 40.67
+  },
+  {
+    "shelter_id": "澳花和平基督長老教會",
+    "risk_level": "Low",
+    "mean_elevation": 85.15,
+    "max_slope": 39.73,
+    "river_distance_category": ">1000m",
+    "river_distance_m": 1206.66,
+    "elevation_std": 37.94
+  }
+]
