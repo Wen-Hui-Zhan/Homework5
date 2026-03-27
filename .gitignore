@@ -23,7 +23,6 @@ MANIFEST
 
 # Jupyter Notebook
 .ipynb_checkpoints
-*.ipynb
 
 # Environment variables
 .env
@@ -51,7 +50,6 @@ ehthumbs.db
 Thumbs.db
 
 # Project specific
-*.html
 *.csv
 *.tif
 *.shp
